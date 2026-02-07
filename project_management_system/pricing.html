@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pricing Page</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- 5.1 NAVBAR-->
+    <nav class="navbar navbar-expand-lg shadow-sm">
+        <div class="container">
+
+            <!-- Brand -->
+            <a class="navbar-brand d-flex align-items-center justify-content-center" href="home.html">
+                <img src="images/logo.png" alt="TaskMaster Logo" class="brand-logo">
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="features.html">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="solutions.html">Solutions</a></li>
+                    <li class="nav-item"><a class="nav-link" href="resource.html">Resources</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+
+                <!-- Right Buttons -->
+                <div class="d-flex gap-3">
+                    <a href="signin.html" class="btn btn-gradients">Get Started</a>
+                    <a href="login.html" class="btn btn-logins">Login</a>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- 5.2 PRICING SECTION -->
+    <section class="pricing-section">
+        <div class="container py-5">
+
+            <!-- Heading -->
+            <h2 class="fw-bold mb-4">Choose the plan that's right for you</h2>
+
+            <!-- Pricing Cards -->
+            <div class="row g-4 mb-5">
+
+                <!-- Free -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card pricing-card p-4">
+                        <h5 class="fw-bold">Free</h5>
+                        <h1>$0 <span class="fs-6 text-muted">per month</span></h1>
+
+                        <button class="btn btn-outline-dark my-3">Get Started</button>
+
+                        <ul class="list-unstyled">
+                            <li>✔ Basic task management</li>
+                            <li>✔ Limited team members</li>
+                            <li>✔ Community support</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Pro -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card pricing-card p-4">
+                        <h5 class="fw-bold">Pro</h5>
+                        <h1>$15 <span class="fs-6 text-muted">per month</span></h1>
+
+                        <button class="btn btn-dark my-3">Upgrade Now</button>
+
+                        <ul class="list-unstyled">
+                            <li>✔ Advanced task management</li>
+                            <li>✔ Unlimited team members</li>
+                            <li>✔ Priority support</li>
+                            <li>✔ Integrations</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Enterprise -->
+                <div class="col-lg-4 col-md-12">
+                    <div class="card pricing-card p-4">
+                        <h5 class="fw-bold">Enterprise</h5>
+                        <h1>Contact Us</h1>
+
+                        <button class="btn btn-outline-dark my-3">Contact Sales</button>
+
+                        <ul class="list-unstyled">
+                            <li>✔ Customizable features</li>
+                            <li>✔ Dedicated account manager</li>
+                            <li>✔ 24/7 support</li>
+                            <li>✔ Security and compliance</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Feature Comparison -->
+            <h3 class="fw-bold mb-3">Feature Comparison</h3>
+
+            <div class="comparison-table table-responsive">
+                <table class="table mb-0">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Free</th>
+                            <th>Pro</th>
+                            <th>Enterprise</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Task Management</td>
+                            <td>Basic</td>
+                            <td>Advanced</td>
+                            <td>Customizable</td>
+                        </tr>
+                        <tr>
+                            <td>Team Members</td>
+                            <td>Limited</td>
+                            <td>Unlimited</td>
+                            <td>Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Support</td>
+                            <td>Community</td>
+                            <td>Priority</td>
+                            <td>24/7</td>
+                        </tr>
+                        <tr>
+                            <td>Integrations</td>
+                            <td>Limited</td>
+                            <td>Full</td>
+                            <td>Full</td>
+                        </tr>
+                        <tr>
+                            <td>Security</td>
+                            <td>Standard</td>
+                            <td>Standard</td>
+                            <td>Enhanced</td>
+                        </tr>
+                        <tr>
+                            <td>Compliance</td>
+                            <td>Basic</td>
+                            <td>Basic</td>
+                            <td>Customizable</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 5.3 FOOTER-->
+    <footer class="footer">
+        <div class="footer-top">
+            <!-- Logo -->
+            <div class="logo">⏳ TaskMaster</div>
+
+            <!-- Menu -->
+            <div class="menu">
+                <a href="#">Home</a>
+                <a href="#">Features</a>
+                <a href="#">Solutions</a>
+                <a href="#">Resources</a>
+                <a href="#">Pricing</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+
+        <!-- Social icons -->
+        <div class="social">
+            <a href="#"><i class="bi bi-twitter"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+        </div>
+
+        <!-- Copyright -->
+        <div class="copyright">
+            ©2024 TaskMaster. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
